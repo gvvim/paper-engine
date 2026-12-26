@@ -1,0 +1,8 @@
+[Unit]
+Description=PaperEngine control socket (waywallen-compatible playlist API)
+
+[Socket]
+ListenStream=127.0.0.1:8765
+
+[Install]
+WantedBy=sockets.target

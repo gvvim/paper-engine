@@ -1,0 +1,13 @@
+{
+    "KPackageStructure": "Plasma/Wallpaper",
+    "KPlugin": {
+        "Authors": [{ "Name": "PaperEngine" }],
+        "Description": "Lightweight player for your Wallpaper Engine library",
+        "Icon": "preferences-desktop-wallpaper",
+        "Id": "org.paperengine.wallpaper",
+        "License": "MIT",
+        "Name": "PaperEngine",
+        "Version": "0.1"
+    },
+    "X-Plasma-API-Minimum-Version": "6.0"
+}

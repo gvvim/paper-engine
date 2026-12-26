@@ -1,0 +1,7 @@
+[Desktop Entry]
+Type=Application
+Name=PaperEngine Playlists
+Comment=Edit PaperEngine wallpaper playlists
+Exec=sh -c '"$HOME/.local/bin/paperengine-helper" edit'
+Icon=view-media-playlist
+Categories=Utility;Settings;

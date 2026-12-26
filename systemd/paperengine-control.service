@@ -1,0 +1,8 @@
+[Unit]
+Description=PaperEngine control server
+Requires=paperengine-control.socket
+
+[Service]
+ExecStart=%h/.local/bin/paperengine-helper serve
+Nice=19
+IOSchedulingClass=idle

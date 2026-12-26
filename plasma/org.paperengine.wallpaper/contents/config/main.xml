@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kcfg xmlns="http://www.kde.org/standards/kcfg/1.0"
+      xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+      xsi:schemaLocation="http://www.kde.org/standards/kcfg/1.0 http://www.kde.org/standards/kcfg/1.0/kcfg.xsd">
+  <kcfgfile name=""/>
+  <group name="General">
+    <entry name="WallpaperId" type="String"><default></default></entry>
+    <entry name="WallpaperTitle" type="String"><default></default></entry>
+    <entry name="WallpaperType" type="String"><default></default></entry>
+    <entry name="WallpaperDir" type="String"><default></default></entry>
+    <entry name="WallpaperFile" type="String"><default></default></entry>
+    <entry name="WallpaperPreview" type="String"><default></default></entry>
+    <entry name="Properties" type="String"><default>{}</default></entry>
+    <!-- JSON: wallpaper folder name -> changed property values -->
+    <entry name="PropertyOverrides" type="String"><default>{}</default></entry>
+    <!-- When set, rotates through this playlist from ~/.config/paperengine/playlists.json -->
+    <entry name="Playlist" type="String"><default></default></entry>
+    <!-- Written by paperengine-helper start/stop/next and the tray icon -->
+    <entry name="ManualPause" type="Bool"><default>false</default></entry>
+    <entry name="NextRequest" type="Int"><default>0</default></entry>
+    <entry name="PlaylistRevision" type="Int"><default>0</default></entry>
+    <!-- 0: maximized/fullscreen window on this screen, 1: on any screen, 2: never -->
+    <entry name="PauseMode" type="Int"><default>0</default></entry>
+    <entry name="PauseProcesses" type="String"><default>godot*--remote-debug</default></entry>
+    <entry name="PauseOnSteamGame" type="Bool"><default>true</default></entry>
+    <entry name="DeepPauseSeconds" type="Int"><default>10</default></entry>
+    <!-- 0: animated effects, 1: static (effects frozen), 2: animated preview -->
+    <entry name="SceneMode" type="Int"><default>0</default></entry>
+    <entry name="SceneFps" type="Int"><default>30</default></entry>
+    <!-- 0: fill (crop), 1: fit, 2: stretch -->
+    <entry name="FillMode" type="Int"><default>0</default></entry>
+    <!-- Colors up to TrueBlackLevel percent brightness become black -->
+    <entry name="TrueBlack" type="Bool"><default>false</default></entry>
+    <entry name="TrueBlackLevel" type="Int"><default>13</default></entry>
+    <entry name="WebFps" type="Int"><default>30</default></entry>
+    <entry name="Muted" type="Bool"><default>true</default></entry>
+    <entry name="Volume" type="Int"><default>50</default></entry>
+    <entry name="YieldAudio" type="Bool"><default>true</default></entry>
+    <entry name="HelperPath" type="String"><default>$HOME/.local/bin/paperengine-helper</default></entry>
+  </group>
+</kcfg>
